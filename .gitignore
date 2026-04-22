@@ -1,3 +1,9 @@
+venv/
+
+
+
+
+
 # Logs
 logs
 *.log
@@ -48,6 +54,10 @@ web_modules/
 *.tsbuildinfo
 
 # Optional npm cache directory
+
+# Python virtual environment
+.venv/
+venv/
 .npm
 
 # Optional eslint cache

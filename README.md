@@ -10,16 +10,17 @@
 
 | Campo | Informação |
 | ------- | ----------- |
-| **Nome do Grupo** | *(preencher)* |
-| **Integrantes** | *(listar todos)* |
-| **E-mail de contato** | *(preencher)* |
-| **Comunidade parceira** | *(preencher)* |
+| **Nome do Grupo** | Grupo 4 |
+| **Integrantes** | Laura Viana, Marcos Eduardo, Nícolas Costa, Giovana Martins | teste
+| **E-mail de contato** | mesuritavieira@gmail.com |
+| **Comunidade parceira** | Centro Municipal de Atendimento Educacional Especializado Dr. Tarso de Coimbra |
 
 ---
 
 ## 🎯 Software a Ser Desenvolvido
 
-(Descreva brevemente a aplicação que será desenvolvida e seu objetivo.)
+Desenvolver um jogo educativo digital que ajude crianças a reconhecer e compreender virtudes por meio de situações visuais do cotidiano. 
+O jogo deve priorizar acessibilidade para crianças surdas ou com deficiência auditiva, uso predominante de imagens e sinais visuais, estímulo à reflexão moral e social e facilidade de uso tanto em computadores da escola quanto em casa.
 
 ---
 

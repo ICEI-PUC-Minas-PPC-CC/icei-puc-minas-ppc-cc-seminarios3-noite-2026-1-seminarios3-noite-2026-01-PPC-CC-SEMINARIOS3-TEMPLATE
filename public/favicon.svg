@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cidade dos Valores">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6C5CE7" />
+      <stop offset="100%" stop-color="#1B1B3A" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD166" />
+      <stop offset="100%" stop-color="#F4A261" />
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+
+  <path
+    d="M10 46h44v4H10zM14 27h11v19H14zM27 18h10v28H27zM39 23h11v23H39z"
+    fill="#F8F7FF"
+  />
+
+  <path
+    d="M18 31h3v4h-3zM18 37h3v4h-3zM30 22h4v4h-4zM30 29h4v4h-4zM30 36h4v4h-4zM43 27h3v4h-3zM43 33h3v4h-3z"
+    fill="#6C5CE7"
+  />
+
+  <path
+    d="M47 15c0 4.8-5.4 9.6-5.4 9.6S36.2 19.8 36.2 15a5.4 5.4 0 1 1 10.8 0Z"
+    fill="url(#gold)"
+  />
+  <circle cx="41.6" cy="15" r="2.1" fill="#FFF4D6" />
+</svg>

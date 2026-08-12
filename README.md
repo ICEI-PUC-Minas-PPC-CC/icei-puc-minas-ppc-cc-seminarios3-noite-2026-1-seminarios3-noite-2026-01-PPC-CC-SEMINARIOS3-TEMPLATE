@@ -10,37 +10,44 @@
 
 | Campo | Informação |
 | ------- | ----------- |
-| **Nome do Grupo** | *(preencher)* |
-| **Integrantes** | *(listar todos)* |
-| **E-mail de contato** | *(preencher)* |
-| **Comunidade parceira** | *(preencher)* |
+| **Nome do Grupo** | Grupo 1 |
+| **Integrantes** | Danthe Belo de Souza Barros, Isabela Katelyn Vilas Boas, Laura Assis Monteiro, Luis Otavio Delapieri Meneghin, Thiago Baruffaldi de Carvalho |
+| **E-mail de contato** | thiagobaruffaldi42@gmail.com |
+| **Comunidade parceira** | Centro Municipal de Atendimento Educacional Especializado Dr. Tarso de Coimbra |
 
 ---
 
-## 🎯 Software a Ser Desenvolvido
+## Projeto Gamificação de Valores: Experiência Acessível em React ##
+Desenvolvimento de uma aplicação web interativa utilizando a biblioteca React, voltada ao ensino de valores éticos e cidadania para os alunos da Escola Tarso de Coimbra. O projeto prioriza a acessibilidade universal para a comunidade surda e com deficiência auditiva, implementando interfaces visuais intuitivas, suporte a Libras (Língua Brasileira de Sinais) e feedbacks táteis/visuais que garantem autonomia total ao usuário, independentemente do seu nível de audição.
 
-(Descreva brevemente a aplicação que será desenvolvida e seu objetivo.)
 
 ---
 
 ## 📁 Estrutura do Repositório
 
 ```cmd
-├── README.md                              ← Este arquivo
+├── README.md                       <- Este arquivo
 ├── docs/
-│   ├── 01-termo-autorizacao.md         ← Termo de autorização e agendamento
-│   ├── 02-documento-requisitos.md      ← Documento de requisitos do software
-│   ├── 03-plano-desenvolvimento.md     ← Plano e cronograma de desenvolvimento
-│   ├── 04-checklist-logistica.md       ← Checklist de preparação e logística
-│   ├── 05-diario-bordo.md             ← Diário de bordo do grupo
-│   └── 06-registro-contatos.md         ← Registro de contatos com a comunidade
-├── src/                                   ← Código-fonte da aplicação
-│   └── README.md                          ← Instruções de setup e execução
+│   ├── 01-termo-autorizacao.md     <- Termo de autorização e agendamento
+│   ├── 02-documento-requisitos.md  <- Documento de requisitos do software
+│   ├── 03-plano-desenvolvimento.md <- Plano e cronograma de desenvolvimento
+│   ├── 04-checklist-logistica.md   <- Checklist de preparação e logística
+│   ├── 05-diario-bordo.md          <- Diário de bordo do grupo
+│   └── 06-registro-contatos.md     <- Registro de contatos com a comunidade
 ├── evidencias/
-│   ├── fotos/                             ← Fotos da entrega presencial
-│   └── prints/                            ← Prints de tela da aplicação
-└── relatorios/
-    └── 07-relatorio-atividades.md      ← Base para o relatório APC (grupo)
+│   ├── fotos/                      <- Fotos da entrega presencial
+│   └── prints/                     <- Prints de tela da aplicação
+├── public/                         <- Arquivos estáticos públicos da aplicação
+│   ├── favicon.svg
+│   └── icons.svg
+├── relatorios/
+│   └── 07-relatorio-atividades.md  <- Base para o relatório APC (grupo)
+├── src/                            <- Código-fonte da aplicação
+│   └── README.md                   <- Instruções de setup e execução
+└── venv/                           <- Ambiente virtual Python (dependências)
+    ├── bin/
+    ├── lib64
+    └── pyvenv.cfg
 ```
 
 ---
@@ -61,6 +68,7 @@ O grupo tem liberdade de escolha. Sugestões do professor:
 
 - **Front-end:** HTML, CSS, JavaScript, React
 - **Back-end (opcional):** Node.js, Python (Flask/Streamlit), etc.
+- **Dados:** postgres, SQL
 - **Hospedagem gratuita:** Streamlit App, Vercel, Netlify, GitHub Pages, Railway
 
 ---
@@ -73,3 +81,20 @@ O grupo tem liberdade de escolha. Sugestões do professor:
 - Mantenham o **diário de bordo atualizado** ao longo do semestre.
 - Idealmente, o software deve ser **hospedado em nuvem** para acesso pela Internet.
 - Sem o desenvolvimento do software, entrega presencial e preenchimento dos relatórios, o grupo **não pode ser aprovado**.
+- Manter os commits de forma organizada , fazendo PR a cada novo commit em uma branch especifica com o objetivo de uma melhor documentação e visualição do que foi feito.
+
+---
+
+## 📸 Fotos da Entrega Presencial
+
+Abaixo estão registradas as evidências fotográficas das reuniões, validações e entrega do projeto com a comunidade do Centro Municipal de Atendimento Educacional Especializado Dr. Tarso de Coimbra:
+
+| Participantes da Reunião Online | Encontro com a Coordenação Escolar |
+|:---:|:---:|
+| ![Participantes Online](evidencias/fotos/WhatsApp%20Image%202026-06-22%20at%2014.24.05%20%281%29.jpeg) | ![Coordenação Escolar](evidencias/fotos/WhatsApp%20Image%202026-06-22%20at%2014.24.06.jpeg) |
+
+| Apresentação das Funcionalidades (Foto 1) | Apresentação das Funcionalidades (Foto 2) |
+|:---:|:---:|
+| ![Apresentação 1](evidencias/fotos/WhatsApp%20Image%202026-06-22%20at%2014.24.05.jpeg) | ![Apresentação 2](evidencias/fotos/WhatsApp%20Image%202026-06-22%20at%2014.24.06%20%281%29.jpeg) |
+
+
